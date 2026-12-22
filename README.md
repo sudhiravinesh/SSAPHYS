@@ -24,3 +24,4 @@
 | 2 | 08/12/2026 (Tue) | Ch 3: Current Electricity — Ohm's Law, Non-Linear $V$-$I$, $\rho(T)$ & Power | [08_12_26_Session2.md](./08_12_26_Session2.md) | [08_12_26_Session2.md](./assignments/08_12_26_Session2.md) |
 | 3 | 15/12/2026 (Tue) | Ch 3: Current Electricity — EMF, Internal Resistance & Cell Combinations | [15_12_26_Session3.md](./15_12_26_Session3.md) | [15_12_26_Session3.md](./assignments/15_12_26_Session3.md) |
 | 4 | 17/12/2026 (Thu) | Ch 3: Current Electricity — Kirchhoff's Rules & Wheatstone Bridge *(Ch 3 Complete)* | [17_12_26_Session4.md](./17_12_26_Session4.md) | [17_12_26_Session4.md](./assignments/17_12_26_Session4.md) |
+| 5 | 24/12/2026 (Thu) | Ch 4: Moving Charges & Magnetism — Biot–Savart Law & Circular Loops | [24_12_26_Session5.md](./24_12_26_Session5.md) | [24_12_26_Session5.md](./assignments/24_12_26_Session5.md) |
